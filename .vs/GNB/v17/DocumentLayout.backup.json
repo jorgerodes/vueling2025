@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jorge\\OneDrive\\Escritorio\\Vueling\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3AAC34F3-D834-4262-8F3C-9BBDA24D9161}|test\\GNB\\GNB.Application.UnitTests\\GNB.Application.UnitTests.csproj|c:\\users\\jorge\\onedrive\\escritorio\\vueling\\test\\gnb\\gnb.application.unittests\\rates\\ratesservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AAC34F3-D834-4262-8F3C-9BBDA24D9161}|test\\GNB\\GNB.Application.UnitTests\\GNB.Application.UnitTests.csproj|solutionrelative:test\\gnb\\gnb.application.unittests\\rates\\ratesservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AAC34F3-D834-4262-8F3C-9BBDA24D9161}|test\\GNB\\GNB.Application.UnitTests\\GNB.Application.UnitTests.csproj|c:\\users\\jorge\\onedrive\\escritorio\\vueling\\test\\gnb\\gnb.application.unittests\\transactions\\transactionservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AAC34F3-D834-4262-8F3C-9BBDA24D9161}|test\\GNB\\GNB.Application.UnitTests\\GNB.Application.UnitTests.csproj|solutionrelative:test\\gnb\\gnb.application.unittests\\transactions\\transactionservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A96ABFC-6BAC-4ADD-896E-B3CC4C665E97}|src\\GNB\\GNB.Application\\GNB.Application.csproj|c:\\users\\jorge\\onedrive\\escritorio\\vueling\\src\\gnb\\gnb.application\\transactions\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A96ABFC-6BAC-4ADD-896E-B3CC4C665E97}|src\\GNB\\GNB.Application\\GNB.Application.csproj|solutionrelative:src\\gnb\\gnb.application\\transactions\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TransactionService.cs",
+              "DocumentMoniker": "C:\\Users\\jorge\\OneDrive\\Escritorio\\Vueling\\src\\GNB\\GNB.Application\\Transactions\\TransactionService.cs",
+              "RelativeDocumentMoniker": "src\\GNB\\GNB.Application\\Transactions\\TransactionService.cs",
+              "ToolTip": "C:\\Users\\jorge\\OneDrive\\Escritorio\\Vueling\\src\\GNB\\GNB.Application\\Transactions\\TransactionService.cs",
+              "RelativeToolTip": "src\\GNB\\GNB.Application\\Transactions\\TransactionService.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAAAIcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T18:17:46.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TransactionServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\jorge\\OneDrive\\Escritorio\\Vueling\\test\\GNB\\GNB.Application.UnitTests\\Transactions\\TransactionServiceTests.cs",
+              "RelativeDocumentMoniker": "test\\GNB\\GNB.Application.UnitTests\\Transactions\\TransactionServiceTests.cs",
+              "ToolTip": "C:\\Users\\jorge\\OneDrive\\Escritorio\\Vueling\\test\\GNB\\GNB.Application.UnitTests\\Transactions\\TransactionServiceTests.cs",
+              "RelativeToolTip": "test\\GNB\\GNB.Application.UnitTests\\Transactions\\TransactionServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIAAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T18:11:04.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RatesServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\jorge\\OneDrive\\Escritorio\\Vueling\\test\\GNB\\GNB.Application.UnitTests\\Rates\\RatesServiceTests.cs",
+              "RelativeDocumentMoniker": "test\\GNB\\GNB.Application.UnitTests\\Rates\\RatesServiceTests.cs",
+              "ToolTip": "C:\\Users\\jorge\\OneDrive\\Escritorio\\Vueling\\test\\GNB\\GNB.Application.UnitTests\\Rates\\RatesServiceTests.cs",
+              "RelativeToolTip": "test\\GNB\\GNB.Application.UnitTests\\Rates\\RatesServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T17:02:53.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
